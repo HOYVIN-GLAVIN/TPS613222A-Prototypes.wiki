@@ -1,5 +1,5 @@
 # TPS613222A
-This repository details some of the information I have gathered through experimenting with the TPS613222A from Texas Instruments. I'm using the IC to boost the voltage of a LiPo or alkaline battery to 5V to run Arduino microcontrollers in my various home projects. By far the easiest to work with so far is the TPS613222. On this page I'll go through the steps in order to make a development board
+This repository details some of the information I have gathered through experimenting with the TPS613222A from Texas Instruments. I'm using the IC to boost the voltage of a LiPo or alkaline battery to 5V to run Arduino microcontrollers in my various home projects.
 
 # Bill of Materials
 
@@ -13,5 +13,12 @@ I ordered the majority of the components for this board from element14.com. I ha
 2x 10uF Electrolytic Capacitor (1834168)
 
 I wasn't too concerned about component selection for the development board, so you should be able to select more appropriate components.
+
+# Files
+Refer to the code section of this repository for the EAGLE library (SOT-23-5 package). Follow the schematic for 5V operation shown in the datasheet.
+
+# Construction Notes
+* Pins on the SOT-23-5 can be difficult to solder. However, soldering NC pins by mistake to another pin (in my case, NC pin 3 to GND pin 2) seems to not effect the operation
+* The 1N5821 lead diameter is 1.5mm
 
 
